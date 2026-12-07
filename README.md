@@ -1,2 +1,2 @@
 # intune-endpoint-pulse
-Microsoft Intune and Entra ID operations dashboard built with PowerShell and Microsoft Graph.
+Modern endpoint management dashboard for Microsoft Intune and Entra ID built with PowerShell and Microsoft Graph.
